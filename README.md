@@ -122,6 +122,22 @@ cds-mcp search_model . Books entity
 cds-mcp search_docs "how to add columns to a select statement in CAP Node.js" 1
 ```
 
+## BTP Cloud Foundry Deployment
+
+This repository can be deployed to SAP BTP Cloud Foundry as an HTTP gateway that starts the stdio MCP server as a child process.
+
+- Use `manifest.yml` to deploy the application.
+- Use `xs-security.json` to configure XSUAA scopes.
+- Use `POST /mcp` to forward MCP JSON-RPC requests to the stdio server.
+
+Example deployment:
+
+```sh
+cf push
+```
+
+> The process is started with `npm start`, which runs `node src/server.js`.
+
 ## Available Tools
 
 > [!NOTE]

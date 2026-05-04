@@ -23,12 +23,17 @@
     "cds-mcp": "./index.js"
   },
   "scripts": {
+    "start": "node src/server.js",
     "test": "node --test --test-concurrency=1",
     "lint": "npx eslint ."
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.29.0",
     "@sap/cds": ">=9",
+    "express": "^4.21.2",
+    "dotenv": "^16.4.5",
+    "@sap/xsenv": "^6.0.0",
+    "@sap/xssec": "^4.8.0",
     "onnxruntime-web": "^1.24.3"
   },
   "devDependencies": {

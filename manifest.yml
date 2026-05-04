@@ -1,0 +1,21 @@
+---
+applications:
+  - name: cap-js-mcp-server
+    memory: 1G
+    instances: 1
+    buildpacks:
+      - nodejs_buildpack
+    command: npm start
+    staging_memory: 1G
+    disk_quota: 1G
+    env:
+      NODE_ENV: production
+      NPM_CONFIG_PRODUCTION: true
+      NODE_OPTIONS: --max-old-space-size=768
+      UI5_MCP_COMMAND: node
+      UI5_MCP_ARGS: ./index.js
+      MCP_RESPONSE_TIMEOUT_MS: 60000
+      # Example: "$XSAPPNAME.mcp.invoke"
+      REQUIRED_SCOPE: ""
+    services:
+      - cap-mcp-xsuaa
