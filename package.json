@@ -30,8 +30,8 @@
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.29.0",
     "@sap/cds": ">=9",
-    "express": "^4.21.2",
-    "dotenv": "^16.4.5",
+    "express": "^5.2.1",
+    "dotenv": "^17.4.2",
     "@sap/xsenv": "^6.0.0",
     "@sap/xssec": "^4.8.0",
     "onnxruntime-web": "^1.24.3"
